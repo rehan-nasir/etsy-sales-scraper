@@ -1,0 +1,25 @@
+# Web Scraping
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+requests>=2.31.0
+firecrawl-py>=0.0.15
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Database
+# sqlite3 is built into Python
+
+# Scheduling
+APScheduler>=3.10.0
+
+# Configuration
+PyYAML>=6.0
+
+# Dashboard
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# Utilities
+python-dateutil>=2.8.0
